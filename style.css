@@ -1,0 +1,46 @@
+@charset "utf-8";
+/* CSS Document */
+img {
+    width: 200px;
+    height: 100px;
+}
+.img1 {
+    width: 900px;
+    height: 500px;
+}
+.img2 {
+    width: 450px;
+    height: 400px;
+}
+
+
+.prin {
+    width: 600px;
+    height: 450px;
+}
+body {
+    background-color: #001757;
+    color: #FFFFFF;
+}
+h1 {
+    font-size: 100px;
+    text-align: center;
+    background-color: #392E6F;
+    font-family: Segoe, "Segoe UI", "DejaVu Sans", "Trebuchet MS", Verdana, sans-serif;
+}
+.center {
+    text-align: center;
+}
+body {
+}
+table {
+    width: 1000px;
+    margin-left: auto;
+    margin-right: auto;
+    background-color: #292929;
+    border: thin solid #C703FC;
+    border-radius: 10px;
+}
+td {
+    border: thin solid #030000;
+}
